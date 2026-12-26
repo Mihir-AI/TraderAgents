@@ -66,8 +66,5 @@ uv run -m backend.trading_floor                 # terminal 3: start the traders
 | `USE_MANY_MODELS` | `False` | Give each trader a different model (GPT, DeepSeek, Gemini, Grok). This needs those API keys |
 | `MASSIVE_API_KEY` | *(none)* | Use real end-of-day market data instead of simulated prices |
 
-> **Watch your API usage.** The trading floor calls the models on a loop until you stop it (Ctrl+C).
 
-## Credits
 
-Built while following Ed Donner's [Agentic AI course](https://github.com/ed-donner/agents) (Week 6, MCP). The original code is MIT licensed; see `LICENSE`.
